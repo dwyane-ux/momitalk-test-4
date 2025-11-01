@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul disesuaikan dengan isi dokumen -->
+    <title>Pemberitahuan Akhir: Implementasi Serentak Nasional Kebijakan Barcode MamiTalk dan Manfaat Dukungan Khusus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Noto Sans umum digunakan untuk Latin script -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            line-height: 1.75; 
+        }
+        /* 인쇄 시 디자인이 잘 유지되도록 Tailwind CSS 인쇄 설정 추가 */
+        @media print {
+            body {
+                background-color: white !important;
+                /* 인쇄 시 여백 최소화 */
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            .shadow-xl {
+                box-shadow: none !important;
+            }
+            .border-t-8 {
+                border-top-width: 6px !important; 
+            }
+            /* 문서 전체 컨테이너가 인쇄 영역에 꽉 차도록 설정 */
+            .print-container {
+                max-width: 100% !important;
+                margin: 0 auto !important;
+                border-radius: 0 !important;
+            }
+            /* 크롬/Edge에서 내용이 잘리는 것을 방지하기 위해 강제 축소 (선택 사항) */
+            @page {
+                size: A4;
+                margin: 1cm; /* 인쇄 여백 조정 */
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 md:p-8">
+
+    <!-- Kontainer utama untuk tampilan dokumen resmi (print-container 클래스 추가) -->
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-lg overflow-hidden print-container">
+        
+        <!-- Garis atas untuk kesan kop surat -->
+        <div class="border-t-8 border-indigo-600"></div>
+
+        <!-- Isi dokumen (dengan padding) -->
+        <div class="p-8 md:p-10 lg:p-12">
+            
+            <!-- 1. Judul dan Tujuan Surat -->
+            <div class="border-b-2 border-gray-200 pb-6 mb-8">
+                <p class="text-lg font-bold text-indigo-600">[Penting / Batas Balasan: Senin, 6 November, 18:00]</p>
+                <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mt-2">
+                    Judul: Pemberitahuan Akhir: Implementasi Serentak Nasional Kebijakan Barcode MamiTalk dan Manfaat Dukungan Khusus
+                </h1>
+            </div>
+
+            <h2 class="text-2xl font-bold text-gray-800 mb-8">
+                Kepada Direktur Rumah Sakit [Nama RS],
+            </h2>
+
+            <!-- 2. Isi Utama -->
+            <div class="text-lg text-gray-700 space-y-5">
+                <p>Kami mendoakan kemajuan Rumah Sakit Anda. Hormat kami, MamiTalk.</p>
+                <p>
+                    Sehubungan dengan ‘Kebijakan Barcode MamiTalk‘ yang telah berhasil diadopsi dan digunakan oleh sebagian besar rumah sakit, kami telah secara final mengonfirmasi <strong class="font-bold text-gray-900">‘Implementasi Serentak Nasional‘</strong> mulai Jumat, 17 November.
+                </p>
+                <p>
+                    Oleh karena itu, kami telah menyiapkan program dukungan khusus terakhir bagi sejumlah kecil rumah sakit yang belum berpartisipasi, untuk implementasi serentak pada tanggal 17 November.
+                </p>
+                <p>
+                    Karena program ini menargetkan implementasi serentak nasional pada 17 November, semua manfaat hanya dapat diterapkan pada rumah sakit yang membalas konfirmasi partisipasi mereka paling lambat **hanya satu hari**, yaitu <strong class="font-bold text-indigo-700">Senin, 6 November, pukul 18:00 (6 sore)</strong>, untuk persiapan sistem, refleksi data, dan pengumuman terpadu.
+                </p>
+            </div>
+
+            <!-- 3. Manfaat Khusus (Highlight Box) -->
+            <div class="my-10 p-6 bg-gray-50 rounded-lg border border-gray-200">
+                <h3 class="text-xl font-bold text-center text-indigo-700 mb-5">
+                    [ Manfaat Dukungan Khusus untuk RS yang Membalas Sebelum Senin, 6 November, 18:00 ]
+                </h3>
+                <p class="text-lg text-gray-700 mb-6">
+                    Rumah sakit yang mengonfirmasi partisipasi mereka hingga batas waktu 6 November akan menerima 4 manfaat dukungan khusus di bawah ini <strong class="font-bold text-gray-900">‘sepenuhnya tanpa biaya‘</strong> untuk implementasi serentak pada tanggal 17.
+                </p>
+                <!-- Daftar Manfaat -->
+                <ol class="list-decimal list-inside space-y-3 text-lg text-gray-800 font-medium">
+                    <li>Penyediaan Baby Cam (Baby Magic) Gratis (Memaksimalkan kepuasan ibu hamil)</li>
+                    <li>Dukungan Promosi Khusus untuk Layanan Non-BPJS RS (Khusus RS non-bersalin, menarik pasien baru)</li>
+                    <li>Penyediaan Souvenir Premium (Seperti Ceradan Soothing Gel, dll.)</li>
+                    <li>
+                        Manfaat Dukungan Khusus untuk Staf Akhir Tahun
+                        <span class="text-sm font-normal text-gray-600">(※ Detail manfaat dapat ditanyakan secara terpisah kepada kontak di bawah)</span>
+                    </li>
+                </ol>
+            </div>
+
+            <!-- 4. Pemberitahuan Penting (Setelah Batas Waktu) -->
+            <div class="my-10 p-6 bg-indigo-50 border-l-4 border-indigo-500 rounded-r-lg">
+                <h3 class="text-xl font-bold text-indigo-800 mb-3">
+                    [ Penting: Setelah 6 November, 18:00 ]
+                </h3>
+                <p class="text-lg text-indigo-800 font-medium leading-relaxed">
+                    4 manfaat khusus di atas tidak akan tersedia secara permanen setelah batas waktu ini (6 November, 18:00), dan beberapa item akan diubah menjadi layanan berbayar.
+                </p>
+            </div>
+
+            <!-- 5. Permintaan Akhir -->
+            <div class="text-lg text-gray-700 space-y-5 mb-10">
+                <p>
+                    Kami memahami jadwal sibuk Direktur Rumah Sakit, namun hal ini adalah masalah penting yang terkait langsung dengan implementasi serentak nasional dan merupakan kesempatan terakhir untuk mendapatkan manfaat langsung bagi operasional rumah sakit. Kami dengan hormat meminta keputusan yang cepat.
+                </p>
+                <p class="font-bold">
+                    Mohon pastikan untuk membalas konfirmasi **'Partisipasi'** atau **'Non-Partisipasi'** kepada kontak di bawah paling lambat **Senin, 6 November, 18:00 (6 sore)**.
+                </p>
+            </div>
+
+            <!-- 6. Informasi Kontak -->
+            <div class="mt-10 mb-8 p-6 bg-slate-50 rounded-lg border border-slate-200">
+                <h3 class="text-xl font-bold text-slate-800 mb-4">▶ Kontak Balasan dan Pertanyaan Manfaat</h3>
+                <div class="text-lg md:text-xl font-bold text-gray-900 space-y-2">
+                    <p>· Kontak: Kevin Lee (Director)</p>
+                    <p>· Telepon: [ Nomor Kontak ]</p>
+                    <p>· Email: [ kevin@humanscape.io ]</p>
+                </div>
+            </div>
+
+            <!-- 7. Penutup -->
+            <div class="mt-12">
+                <p class="text-lg text-gray-700">
+                    Terima kasih atas pertimbangan Anda.
+                </p>
+                <p class="text-xl font-bold text-gray-800 text-right mt-6">
+                    Hormat kami,<br>Tim MamiTalk
+                </p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
